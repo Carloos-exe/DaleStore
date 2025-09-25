@@ -1,0 +1,79 @@
+body{
+
+
+    background-color: black;
+    color: white;
+    list-style: square;
+    font-family:  sans-serif;
+
+}
+
+header{
+
+    display: flex;
+    background-color: rgb(43, 214, 226);
+    width: 100%;
+    padding: 10px;
+    padding-left: 0px;
+    color: deeppink;
+    justify-content: space-between; 
+    border: 1px solid rgb(179, 255, 0)   ;  
+
+}
+
+.logo a{
+    font-size: large; 
+    text-transform: capitalize;
+    text-decoration: none;
+    
+}
+
+.logo h1{
+
+background-color: chartreuse;
+color: black;
+margin-left: 0;
+padding-left: 0;
+border: 1px solid red   ;
+}
+
+.navbar{
+    display: inline-flex;
+    gap: 20px;
+   align-items: center;
+   border: 1px solid rgb(0, 110, 255)    ;
+   
+
+}
+
+.menu{
+    align-items: center;
+    border: 1px solid red;
+}
+
+.menu ul{
+    font-size: large;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    background-color: saddlebrown;
+    padding-left: 0px;
+}
+
+.searchbox {
+    display: inline-flex;
+    border: 1px solid rgb(98, 0, 255)  ;
+}
+
+.searchbox input{
+    color: black    
+}
+
+.search{
+    background: black;
+}
+
+
+
+
+
